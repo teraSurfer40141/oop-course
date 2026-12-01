@@ -19,4 +19,11 @@ public class RemoveEvens {
             }
         }
     }
+    static void removeEvensByIterator(List<Integer> xs){
+        for (Integer x : xs){
+            if (x % 2 == 0) {
+                xs.remove(x);
+            }
+        }
+    }
 }
